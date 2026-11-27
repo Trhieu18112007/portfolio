@@ -1,0 +1,66 @@
+/* variables.css — Design tokens */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ── Dark theme (default) ─────────────────────────────────── */
+:root {
+  --bg:       #090B0F;
+  --bg2:      #11151C;
+  --surf:     #1B222D;
+  --tx:       #F2F4F7;
+  --tx2:      #929BA8;
+  --accent:   #FF6B35;
+  --accent-hover: #FF8355;
+  --border:   rgba(255, 255, 255, 0.09);
+  --shadow:   0 4px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 48px rgba(0, 0, 0, 0.6);
+
+  /* Fonts */
+  --font-head: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing (4px base) */
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3:  12px;
+  --sp-4:  16px;
+  --sp-5:  20px;
+  --sp-6:  24px;
+  --sp-7:  32px;
+  --sp-8:  40px;
+  --sp-9:  56px;
+  --sp-10: 80px;
+
+  /* Border radius */
+  --r-sm:  6px;
+  --r-md:  12px;
+  --r-lg:  20px;
+  --r-xl:  32px;
+  --r-full: 9999px;
+
+  /* Transitions */
+  --ease:  cubic-bezier(0.4, 0, 0.2, 1);
+  --dur:   220ms;
+  --dur-slow: 400ms;
+
+  /* Nav height */
+  --nav-h: 64px;
+
+  /* Green for availability */
+  --green: #22C55E;
+}
+
+/* ── Light theme ──────────────────────────────────────────── */
+[data-theme="light"] {
+  --bg:       #FAFAFA;
+  --bg2:      #F4F4F5;
+  --surf:     #FFFFFF;
+  --tx:       #111318;
+  --tx2:      #4B5563;
+  --accent:   #E85D20;
+  --accent-hover: #D14E18;
+  --border:   rgba(0, 0, 0, 0.08);
+  --shadow:   0 4px 24px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 48px rgba(0, 0, 0, 0.18);
+}
